@@ -1,4 +1,4 @@
-<div align="center"><b>CachyOS Hyprland Settings</b></div>
+<div align="center"><b>CachyOS Hyprland Settings for Framework 16</b></div>
 
 **Hyprland** is a dynamic tiling Wayland compositor based on wlroots that doesn't sacrifice on its looks. It supports multiple layouts, fancy effects, and has a very flexible IPC model allowing for a lot of customization.
 
